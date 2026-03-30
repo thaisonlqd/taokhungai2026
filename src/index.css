@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Playfair Display", serif;
+  
+  --radius-4xl: 2rem;
+  --radius-5xl: 3rem;
+  --radius-6xl: 4rem;
+
+  --color-indigo-50: #f5f7ff;
+  --color-indigo-100: #ebf0fe;
+  --color-indigo-200: #ced9fd;
+  --color-indigo-300: #adc0fc;
+  --color-indigo-400: #8ba7fa;
+  --color-indigo-500: #6a8efa;
+  --color-indigo-600: #4a75f9;
+  --color-indigo-700: #3b5dc7;
+  --color-indigo-800: #2c4695;
+  --color-indigo-900: #1d2f64;
+  --color-indigo-950: #0f1732;
+}
+
+@layer base {
+  body {
+    @apply antialiased selection:bg-indigo-500/30 selection:text-indigo-900 dark:selection:text-indigo-100;
+  }
+}
+
+.scientific-grid {
+  background-image: 
+    linear-gradient(to right, rgba(74, 117, 249, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(74, 117, 249, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.scientific-dots {
+  background-image: radial-gradient(rgba(74, 117, 249, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-200 dark:bg-slate-800 rounded-full hover:bg-indigo-400 dark:hover:bg-indigo-600 transition-colors;
+}
